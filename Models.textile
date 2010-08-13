@@ -1,0 +1,39 @@
+One of the goals of Overmind is to keep track of the metadata associated with the instances (virtual or physical) that it manages. Here is a first cut at how this metadata can be modeled, loosely based on the information required by libcloud.
+
+h2. Providers
+
+This table/model keeps track of information needed to connect to a specific provider (e.g. EC2, Rackspace, Slicehost, etc). Each provider can have several accounts associated with it, each account with its own connection keys. We could have a numeric id too here, but a 'name' string is probably good enough (as in a MongoDB document).
+
+name: string
+account: string
+key1: string // example: EC2_ACCESS_ID, RACKSPACE_USER, SLICEHOST_API_KEY
+key2: string // example: EC2_SECRET_KEY, RACKSPACE_KEY
+default_image_32bit: string // example: EC2 AMI ID, Rackspace Image ID
+default_image_64bit: string // example: EC2 AMI ID, Rackspace Image ID
+
+Primary key: name + account
+
+h2. Provider-specific 'instances'
+
+The table/model can be named ProviderName_instances -- for example EC2_instances or Rackspace_instances. The structure of this table is specific to the provider. Here is an example for EC2_instances:
+
+account: string
+instance_id: string
+reservation_id: string
+owner: string
+ami: string
+aki: string
+ari: string
+state: string
+public_dns: string
+private_dns: string
+launch_key: string
+security_group: string
+machine_type: string
+local_launch_time: timestamp
+region: string
+availability_zone: string
+hostname: string
+internal_ip: string
+external_ip: string
+environment: string // example: stage, test, dev, prod
