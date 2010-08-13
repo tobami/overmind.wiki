@@ -1,6 +1,8 @@
 We want to develop iteratively, with bite-sized steps and refactor as needed.
 
 h2. First Milestone
+
+The goal is to have a *unified front-end* to public clouds, private clouds, and dedicated hardware.
 * Very basic Django WebUI
 * DB Schema
 * Use libcloud to interface with clouds
@@ -8,15 +10,17 @@ h2. First Milestone
 * Instance tagging
 
 h2. Second milestone
+
+As a second step, implement, as a *push architecture*, basic mapping of Overmind tags to *Configuration Management* systems's roles
 * Fabric/Kokki bindings: when a tag is added to a resource (instance/server), fabric instructs kokki to execute the role for that server
 * Fabric/Chef bindings: no need to settle on Kokki. We can be CM agnostic, because with a push mechanism it is trivial to support Chef-solo
-* Micro-clouds: A dedicated server can be considered a micro-cloud, and VMs can be created/destroy exactly like in a private cloud. Only with a very tiny capacity. Microcloud would be a new libcloud driver. The provider would be any dedicated server.
-* The alternative if development goes slowly, is to asign a dom0 role to a dedicated server, which creates the VMs defined in the receipt parameters, and its DomUs can then be added as "dedicated servers". It is easier than micro-cloud, but its VMs will have to be created through roles, destroyed manually and removed from Overmind manually.
+* Micro-clouds: A dedicated server can be considered a micro-cloud, and VMs can be created/destroyed exactly like in a private cloud. Only with a very tiny capacity. Microcloud would be a new libcloud driver. The provider would be any dedicated server.
+** The alternative if development goes slowly, is to asign a dom0 role to a dedicated server, which creates the VMs defined in the receipt parameters, and its DomUs can then be added as "dedicated servers". It is easier than micro-cloud, but its VMs will have to be created through roles, destroyed manually and removed from Overmind manually.
 * Begin to design and implement a good UI
 
 h2. Third milestone
 
-The main goal should be to complement the initial push architecture (fabric's kokki/Chef-solo calls, which should be left a simple option) , with a pull/queue architecture.
+The main goal should be to complement the initial push architecture (fabric's kokki/Chef-solo calls) , with a *pull/queue architecture*.
 * Rabbitqm queue
 * Messaging architecture (important to get right!)
 * Agent. The agent will just:
@@ -27,15 +31,25 @@ The main goal should be to complement the initial push architecture (fabric's ko
 * UI should now be *great*
 
 h2. Forth milestone
+
+This will be a *stable release*, maybe the first to get wider exposure.
+* Refine the CM pull architecture
+** Cement messaging API
+** Test scalability and fine-tune accordingly
 * Add basic monitoring by extending the agent:
-** Execute monitoring Python/bash/X scripts (nagios equiv to plugins) with simple api . Study the possibility to reuse nagios plugins (perl scripts?)
-**  Store monitoring data in a new MongoDB DB (instead of RRDTool, see https://www.cloudkick.com/blog/2010/mar/02/4_months_with_cassandra/)
-**  cpu/mem/disk data should be shown in the node list and its status set accordingly (ala cloudkick)
-**  Basic monitoring graphs implemented (maybe only cpu/mem/disk at first)
+** Execute client-side, monitoring Python/bash/X scripts (nagios equiv to plugins) with simple api
+** As a first step, only report basic readings (cpu/mem, etc) to display real-time status, but don't record history
+**  cpu/mem/disk data should be shown in the node list and its status set accordingly
 
 h2. Fifth milestone onward
+
 * Make monitoring a serious feature
+** Study the possibility to reuse nagios plugins (perl scripts?)
+**  Store monitoring data in the main DB
+**  Graphs
+
 * Start incorporating advanced functionality:
+** Store monitoring data in a new MongoDB DB?
 ** Cloning server constellations: www.rightscale.com/products/advantages/managing-systems-not-servers.php
 ** Load Balancing, etc: https://fedorahosted.org/opus/
 ** Service guarantee, etc: www.openqrm.com/
