@@ -13,9 +13,11 @@ default_image_64bit: string // example: EC2 AMI ID, Rackspace Image ID
 
 Primary key: name + account
 
-h2. Provider-specific 'instances'
+h2. Provider-specific 'nstances
 
-The table/model can be named ProviderName_instances -- for example EC2_instances or Rackspace_instances. The structure of this table is specific to the provider. Here is an example for EC2_instances:
+The table/model can be named ProviderName_instances -- for example EC2_instances or Rackspace_instances. The structure of this table is specific to the provider. 
+
+Here is an example for EC2_instances:
 
 account: string
 instance_id: string
