@@ -40,6 +40,7 @@ This will be a *stable release*, maybe the first to get wider exposure.
 ** Execute client-side, monitoring Python/bash/X scripts (nagios equiv to plugins) with simple api
 ** As a first step, only report basic readings (cpu/mem, etc) to display real-time status, but don't record history
 **  cpu/mem/disk data should be shown in the node list and its status set accordingly
+** As a bonus, the agent could gather (on first run?) system information. Maybe using something like ohai
 
 h2. Fifth milestone onward
 
