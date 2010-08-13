@@ -38,7 +38,7 @@ availability_zone: string
 hostname: string
 internal_ip: string
 external_ip: string
-environment: string // example: stage, test, dev, prod
+production_state: string // example: stage, test, dev, prod
 
 h2. Provider-specific storage
 
