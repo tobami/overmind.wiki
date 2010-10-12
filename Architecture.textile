@@ -1,3 +1,3 @@
 h2. Diagram of the Provisioning architecture:
 
-[[/images/overmind_architecture.png|width=500px|float|align=right]]
+[[/images/overmind_architecture.png|width=500px]]
