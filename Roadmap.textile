@@ -9,19 +9,25 @@ The goal is to have a *unified front-end* to public clouds, private clouds, and 
 * Provider plugins infrastructure [Done]
 * Dedicated server plugin [Done]
 * REST API [Done]
-* User authentication
+* User authentication [Done]
+
+Milestone 1 has been released as Overmind 0.1
 
 h2. Second milestone
 
 As a second step, implement, as a *push architecture*, basic mapping of Overmind tags to *Configuration Management* systems's roles
+* Caching of images
 * Node tagging
-* Fabric/Kokki bindings: when a tag is added to a resource (instance/server), fabric instructs kokki to execute the role for that server
-* Fabric/Chef bindings: no need to settle on Kokki. We can be CM agnostic, because with a push mechanism it is trivial to support Chef-solo
+* Configuration Management
+** Plugin architecture. Start with Chef-solo and kokki plugins
+** Discuss best way to implement it.
+*** A user can define roles associated to a tag
+*** We can begin with a simple push architecture using fabric. When a tag is added to a resource (instance/server), fabric instructs kokki/chef-solo to execute a role for that server
 * Begin to design and implement a good UI
 
 h2. Third milestone
 
-The main goal should be to complement the initial push architecture (fabric's kokki/Chef-solo calls) , with a *pull/queue architecture*.
+The main goal should be to complete or complement the initial push architecture (fabric's kokki/Chef-solo calls) , with a *pull/queue architecture*.
 * Rabbitqm queue
 * Messaging architecture (important to get right!)
 * Agent. The agent will just:
