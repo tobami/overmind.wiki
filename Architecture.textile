@@ -1,3 +1,9 @@
-h2. Diagram of the Provisioning architecture:
+The provisioning architecture is organized around the notions of Providers and Nodes.
+Providers have an associated provider_type, which corresponds to a Controller, or Driver. Drivers are either libcloud's Drivers, or any driver found in the provisioning/plugin/ directory.
+Provider Plugins can be from very simple, like the Dedicated Hardware plugin, to a full-fledged libcloud Driver.
+
+Nodes are any server, be it virtual or physical.
+
+h3. High level view of the Provisioning architecture:
 
 [[/images/overmind_architecture.png|width=500px]]
