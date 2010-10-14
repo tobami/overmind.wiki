@@ -24,19 +24,16 @@ As a second step, implement, as a *push architecture*, basic mapping of Overmind
 *** A user can define roles associated to a tag
 *** We can begin with a simple push architecture using fabric. When a tag is added to a resource (instance/server), fabric instructs kokki/chef-solo to execute a role for that server
 * Begin to design and implement a good UI
+* Possibly a job queue with Celery
 
 h2. Third milestone
 
-The main goal should be to complete or complement the initial push architecture (fabric's kokki/Chef-solo calls) , with a *pull/queue architecture*.
+The main goal should be to complement the initial push architecture (fabric's kokki/Chef-solo calls) , with a *pull/queue architecture*.
 * Rabbitqm queue
-* Messaging architecture (important to get right!)
+* Messaging architecture
 * Agent. The agent will just:
 ** Consume the queue
 ** Execute kokki when needed, passing it the appropiate parameters
-** (cron job that checks agent up?)
-* In case it proves difficult, a first step would be to implement a normal Client/Server architecture the Chef/Puppet way
-* Micro-clouds: A dedicated server can be considered a micro-cloud, and VMs can be created/destroyed exactly like in a private cloud. Only with a very tiny capacity. Microcloud would be a new libcloud driver. The provider would be any dedicated server.
-** The alternative if development goes slowly, is to asign a dom0 role to a dedicated server, which creates the VMs defined in the receipt parameters, and its DomUs can then be added as "dedicated servers". It is easier than micro-cloud, but its VMs will have to be created through roles, destroyed manually and removed from Overmind manually.
 * UI should now be *great*
 
 h2. Forth milestone
@@ -60,7 +57,7 @@ h2. Fifth milestone onward
 **  Graphs
 
 * Start incorporating advanced functionality:
-** Store monitoring data in a new MongoDB DB?
+** Store monitoring data in a second DB (MongoDB)?
 ** Cloning server constellations: www.rightscale.com/products/advantages/managing-systems-not-servers.php
 ** Load Balancing, etc: https://fedorahosted.org/opus/
 ** Service guarantee, etc: www.openqrm.com/
