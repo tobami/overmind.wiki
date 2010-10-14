@@ -1,0 +1,33 @@
+h2. Prerequisites
+
+Make sure you have the following packages installed:
+
+* Python 2.6+
+* Django 1.2+
+* libcloud
+* django-piston (optional -- for the REST API)
+* IPy (optional -- IP address validation for the “Dedicated Hardware” plugin)
+
+h2. Create ssh keypair
+
+* use ssh-keygen to create an ssh keypair
+** make sure you specify RSA as the key type, because Amazon EC2 doesn't import DSA keys
+** you can accept the default name, or call the public key something like overmind.pem
+* if you want to use Overmind with Amazon EC2, you need to import the public key into Amazon EC2 for example via "ec2-import-keypair":http://docs.amazonwebservices.com/AWSEC2/latest/CommandLineReference/index.html?ApiReference-cmd-ImportKeyPair.html
+** Overmind will support key import natively as soon as it will be added to libcloud
+
+h2. Install Overmind
+
+* download the .tar.gz. / .zip archive, or git clone from source if you're adventurous
+* change directories into overmind/overmind
+* if the name of the public key generated above is different from id_rsa.pub, modify settings.py and set PUBLIC_KEY_FILE to the correct value (for example "overmind.pub")
+* run @python manage.py syncdb@ to create the initial database
+** you will be prompted for a user name, email and password -- make sure you don't skip this step, because that user name will be the initial administrator-type user for the Overmind application
+* run @python manage.py runserver OVERMIND_IP:OVERMIND_PORT@ to launch the Overmind Django application (or you can skip OVERMIND_IP:OVERMIND_PORT, in which case Overmind will run on 127.0.0.1:8000)
+
+h2. Using Overmind
+
+This should be self-explanatory. Once you log in using the username/password you specified during the syncdb step, you will be able to create providers and nodes. You will also be able to manage users if you click on the Settings menu option.
+
+
+
