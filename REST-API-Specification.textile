@@ -20,5 +20,5 @@
 |||||realm=REALM_ID||
 |||||flavor=FLAVOR_ID||
 |||||image=IMAGE_ID||
-
-
+||Update node name|PUT|PUT /api/nodes/NODE_ID|name=NODE_NAME|JSON dict with all attributes of the node that was updated|
+||Delete node|DELETE|DELETE /api/nodes/NODE_ID||JSON dict with all attributes of the node that was deleted|
