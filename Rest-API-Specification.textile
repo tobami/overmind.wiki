@@ -1,3 +1,3 @@
-|*Resource*|*Operation*|*HTTP Method*|*URL*|*Payload/query string*|*Parameter required?*|*HTTP Code for success*|*HTTP Code for failure/error*|	*HTTP Payload returned*|
-|Providers|List all providers|GET|GET /api/providers/|None|	NO|	200 OK||	JSON list containing all provider ids|
-||List providers of a given type|GET|GET /api/providers/|provider_type=PROVIDER_TYPE|YES|200 OK||JSON list containing provider ids for PROVIDER_TYPE|
+|*Resource*|*Operation*|*HTTP Method*|*URL*|*Payload/query string*||	*HTTP Payload returned*|
+|Providers|List all providers|GET|GET /api/providers/|None|JSON list containing all provider ids|
+||List providers of a given type|GET|GET /api/providers/|provider_type=PROVIDER_TYPE|JSON list containing provider ids for PROVIDER_TYPE|
