@@ -10,3 +10,15 @@
 |||||access_key=ACCESS_KEY||
 |||||secret_key=SECRET_KEY||
 ||Delete a specific provider|DELETE|DELETE /api/providers/PROVIDER_ID||JSON dict with all attributes of the provider that was deleted|
+|*Nodes*|List all nodes|GET|GET /api/nodes/||JSON list of non-decommissioned nodes with their associated detailed info|
+||List nodes for a given provider|GET|GET /api/nodes/|provider_id=PROVIDER_ID|JSON list of non-decommissioned nodes with their associated detailed info for PROVIDER_ID|
+||List nodes, including Decommissioned|GET|GET /api/nodes/|show_decommissioned=true|JSON list of all nodes with their associated detailed info|
+||List specific node by ID|GET|GET /api/nodes/NODE_ID||JSON dict with all attributes of the specific node|
+||List specific node by name|GET|GET /api/nodes/|name=NODE_NAME|JSON dict with all attributes of the specific node|
+||Create node for a specific provider|POST|POST /api/nodes/|provider_id=PROVIDER_ID|JSON dict with id of node created (generated on the server side) and all other attributes of the node|
+|||||name=NODE_NAME||
+|||||realm=REALM_ID||
+|||||flavor=FLAVOR_ID||
+|||||image=IMAGE_ID||
+
+
