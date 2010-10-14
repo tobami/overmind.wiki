@@ -1,10 +1,10 @@
 The provisioning architecture is organized around the notions of Providers and Nodes.
 
-Providers have an associated provider_type, which corresponds to a Controller, or Driver. Drivers are either libcloud's Drivers, or any driver found in the provisioning/plugin/ directory.
+Providers have an associated provider_type, which corresponds to a Controller, or Driver. Drivers are either libcloud's Drivers, or any driver found in the provisioning/plugin/ directory. Examples of Providers: Rackspace, EC2 (with its various regions, each region being a separate Provider), GoGrid, Slicehost, etc. (see the "list of Providers supported by libcloud":http://incubator.apache.org/libcloud/).
 
 Provider Plugins can range from very simple, like the Dedicated Hardware plugin, to a full-fledged libcloud Driver.
 
-Nodes are any server, be it virtual or physical.
+Nodes are any server, be it virtual or physical. Examples of Nodes: Rackspace instances, EC2 instances.
 
 h3. High level view of the Provisioning architecture:
 
