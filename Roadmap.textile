@@ -15,7 +15,7 @@ Milestone 1 has been released as Overmind 0.1
 
 h2. Second milestone
 
-As a second step, implement, as a *push architecture*, basic mapping of Overmind tags to *Configuration Management* systems's roles
+As a second step, implement *Configuration Management* by associating CMS roles to Overmind tags
 * Caching of images
 * Node tagging
 * Configuration Management
@@ -29,17 +29,17 @@ As a second step, implement, as a *push architecture*, basic mapping of Overmind
 h2. Third milestone
 
 The main goal should be to complement the initial push architecture (fabric's kokki/Chef-solo calls) , with a *pull/queue architecture*.
-* Rabbitqm queue
-* Messaging architecture
-* Agent. The agent will just:
-** Consume the queue
-** Execute kokki when needed, passing it the appropiate parameters
+* Pull/queue architecture
+** Messaging architecture (Rabbitqm)
+** Agent. The agent will just:
+*** Consume the queue
+*** Execute kokki when required, passing it the appropiate parameters
 * UI should now be *great*
 
 h2. Forth milestone
 
 This will be a *stable release*, maybe the first to get wider exposure.
-* Refine the CM pull architecture
+* Refine the CM pull/queue architecture
 ** Cement messaging API
 ** Test scalability and fine-tune accordingly
 * Add basic monitoring by extending the agent:
