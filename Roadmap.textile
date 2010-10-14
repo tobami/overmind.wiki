@@ -36,7 +36,7 @@ The main goal should be to complement the initial push architecture (fabric's ko
 *** Execute kokki when required, passing it the appropiate parameters
 * UI should now be *great*
 
-h2. Forth milestone
+h2. Fourth milestone
 
 This will be a *stable release*, maybe the first to get wider exposure.
 * Refine the CM pull/queue architecture
