@@ -30,7 +30,7 @@ h2. Third milestone
 
 The main goal should be to complement the initial push architecture (fabric's kokki/Chef-solo calls) , with a *pull/queue architecture*.
 * Pull/queue architecture
-** Messaging architecture (Rabbitqm)
+** Messaging architecture (RabbitMQ)
 ** Agent. The agent will just:
 *** Consume the queue
 *** Execute kokki when required, passing it the appropiate parameters
