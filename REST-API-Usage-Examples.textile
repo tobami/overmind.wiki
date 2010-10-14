@@ -1,4 +1,4 @@
-In all the following examples, the following environment variables are assumed to have proper values:
+The following environment variables are assumed to have proper values:
 
 USER="your Overmind username"
 PASS="your Overmind password"
