@@ -6,6 +6,12 @@ Provider Plugins can range from very simple, like the Dedicated Hardware plugin,
 
 Nodes are any server, be it virtual or physical. Examples of Nodes: Rackspace instances, EC2 instances.
 
+A Node has the following main attributes (which can be set via either the Web interface or the REST API):
+* name
+* realm (this is the equivalent of a Rackspace Datacenter, or an EC2 Region)
+* flavor (this is the equivalent of a Rackspace instance size, or an EC2 instance type)
+* image (this is the equivalent of a Rackspace server image, or an EC2 AMI)
+
 h3. High level view of the Provisioning architecture:
 
 [[/images/overmind_architecture.png|width=500px]]
