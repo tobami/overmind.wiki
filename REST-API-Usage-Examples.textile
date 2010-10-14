@@ -1,0 +1,20 @@
+h2. EC2 examples
+
+In all the following examples, the following environment variables are assumed to have proper values:
+
+EC2_ACCESS_ID="your EC2 access id"
+EC2_SECRET_KEY="your EC2 secret key"
+USER="your Overmind username"
+PASS="your Overmind password"
+OVERMIND_IP="IP address of server where Overmind is running"
+OVERMIND_PORT="port number where Overmind is running"
+
+h3. Creating a new EC2 provider
+
+PROVIDER_TYPE="EC2_US_EAST" or "EC2_US_WEST" or "EC2_EU_WEST"
+NAME="my_new_EC2_provider_name"
+
+@curl --user $USER:$PASS -i -H "Accept: application/json" -X POST -d "name=$NAME&provider_type=$PROVIDER_TYPE&access_key=$EC2_ACCESS_ID&secret_key=$EC2_SECRET_KEY"  http://${OVERMIND_IP}:${OVERMIND_PORT}/api/providers/@
+
+
+
