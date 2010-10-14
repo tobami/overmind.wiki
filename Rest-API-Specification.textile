@@ -9,3 +9,4 @@
 ||Update attributes for a specific provider|PUT|PUT /api/providers/PROVIDER_ID|name=PROVIDER_NAME|JSON dict with all attributes of the provider that was updated|
 |||||access_key=ACCESS_KEY||
 |||||secret_key=SECRET_KEY||
+||Delete a specific provider|DELETE|DELETE /api/providers/PROVIDER_ID||JSON dict with all attributes of the provider that was deleted|
