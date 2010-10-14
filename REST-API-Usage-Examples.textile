@@ -9,7 +9,7 @@ h3. Listing all providers
 
 @curl --user $USER:$PASS http://${OVERMIND_IP}:${OVERMIND_PORT}/api/providers/@
 
-h3. Creating a new EC2 provider
+h3. Creating an EC2 provider
 
 EC2_ACCESS_ID="your EC2 access id"
 EC2_SECRET_KEY="your EC2 secret key"
@@ -18,6 +18,17 @@ NAME="my_new_EC2_provider_name"
 
 @curl --user $USER:$PASS -i -H "Accept: application/json" -X POST -d "name=$NAME&provider_type=$PROVIDER_TYPE&access_key=$EC2_ACCESS_ID&secret_key=$EC2_SECRET_KEY"  http://${OVERMIND_IP}:${OVERMIND_PORT}/api/providers/@
 
+h3. Creating an EC2 node
+
+EC2_ACCESS_ID="your EC2 access id"
+EC2_SECRET_KEY="your EC2 secret key"
+PROVIDER_ID=1
+NAME='test_api_node'
+REALM_ID=0
+FLAVOR_ID="m1.small"
+IMAGE_ID="ami-00194945"
+
+@curl --user $USER:$PASS -i -H "Accept: application/json" -X POST -d "provider_id=$PROVIDER_ID&name=$NAME&realm=$REALM_ID&flavor=$FLAVOR_ID&image=$IMAGE_ID"  http://${OVERMIND_IP}:${OVERMIND_PORT}/api/nodes/@
 
 
 
