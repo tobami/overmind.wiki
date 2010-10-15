@@ -5,3 +5,4 @@ h2. TOC:
 * [[Installation]]
 * [[REST API specification]]
 * [[REST API usage examples]]
+* [[How to contribute]]
