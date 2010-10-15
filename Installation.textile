@@ -5,6 +5,7 @@ Make sure you have the following packages installed:
 * Python 2.6+
 * Django 1.2+
 * libcloud
+* Paramiko (python ssh library)
 * django-piston (optional -- for the REST API)
 * IPy (optional -- IP address validation for the “Dedicated Hardware” plugin)
 
