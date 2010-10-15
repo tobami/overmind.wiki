@@ -13,7 +13,7 @@ h2. Create ssh keypair
 
 * use ssh-keygen to create an ssh keypair
 ** make sure you specify RSA as the key type, because Amazon EC2 doesn't import DSA keys
-** you can accept the default name, or call the public key something like overmind.pem
+** you can accept the default name, or give the public key a name like overmind.pub
 * if you want to use Overmind with Amazon EC2, you need to import the public key into Amazon EC2 for example via "ec2-import-keypair":http://docs.amazonwebservices.com/AWSEC2/latest/CommandLineReference/index.html?ApiReference-cmd-ImportKeyPair.html
 ** Overmind will support key import natively as soon as it will be added to libcloud
 
