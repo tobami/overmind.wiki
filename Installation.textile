@@ -27,7 +27,7 @@ h2. Install Overmind
 
 h2. Using Overmind
 
-This should be self-explanatory. Once you log in using the username/password you specified during the syncdb step, you will be able to create providers and nodes. You will also be able to manage users if you click on the Settings menu option.
+* hit http://OVERMIND_IP:OVERMIND_PORT/overview
+* log in using the username/password you specified during the syncdb step
 
-
-
+The rest should be self-explanatory. Once you log in, you will be able to create providers and nodes. You will also be able to manage users if you click on the Settings menu option.
