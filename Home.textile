@@ -6,3 +6,4 @@ h2. TOC:
 * [[REST API specification]]
 * [[REST API usage examples]]
 * [[How to contribute]]
+* [[Architecture explorations]]
