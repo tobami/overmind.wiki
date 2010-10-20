@@ -4,7 +4,7 @@ h3. Adding new providers
 
 The easiest way to make a difference is to "test" a new provider so that we can add support to it.
 
-Overmind can use natively any cloud supported by libcloud ([[current support|http://incubator.apache.org/libcloud/]]). While we only managed to test EC2 and Rackspace so far, adding a new provider is as easy as editing your [[provider_meta.py|http://github.com/tobami/overmind/blob/master/overmind/provisioning/provider_meta.py]] file.
+Overmind can use natively any cloud supported by libcloud ([[see current support|http://incubator.apache.org/libcloud/]]). While we only managed to test EC2 and Rackspace so far, adding a new provider is as easy as editing your [[provider_meta.py|http://github.com/tobami/overmind/blob/master/overmind/provisioning/provider_meta.py]] file.
 
 To add GoGrid, for example, just add this to provider_meta.py:
 <pre>
