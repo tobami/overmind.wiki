@@ -9,7 +9,7 @@
 ||Update attributes for a specific provider|PUT|@/api/providers/PROVIDER_ID@|@name=PROVIDER_NAME@|JSON dict with all attributes of the provider that was updated|
 |||||@access_key=ACCESS_KEY@||
 |||||@secret_key=SECRET_KEY@||
-||Delete a specific provider|DELETE|<pre>/api/providers/PROVIDER_ID</pre>||JSON dict with all attributes of the provider that was deleted|
+||Delete a specific provider|DELETE|@/api/providers/PROVIDER_ID@||JSON dict with all attributes of the provider that was deleted|
 |*Images*|List all images from a particular provider|GET|@/api/providers/PROVIDER_ID/images/@||JSON list containing all image ids|
 ||Retrieve attributes for specific image by ID|GET|@/api/providers/PROVIDER_ID/images/ID@||JSON dict with all attributes of a specific image by id|
 ||Retrieve attributes for specific image by the provider's own image_id|GET|@/api/providers/PROVIDER_ID/images/@|@image_id=IMAGE_ID@|JSON dict with all attributes of a specific image by image_id|
