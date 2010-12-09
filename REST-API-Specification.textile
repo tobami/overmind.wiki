@@ -1,4 +1,4 @@
-|*Resource*|*Operation*|*HTTP Method*|*URL*|*Query string*|	*HTTP Payload returned*|
+|*Resource*|*Operation*|*HTTP Method*|*URL*|*Query string*|	*%HTTP Payload returned%*|
 |*Providers*|List all providers|GET|@/api/providers/@||JSON list containing all provider ids|
 ||List providers of a given type|GET|@/api/providers/@|@provider_type=PROV_TYPE@|JSON list containing provider ids for PROVIDER_TYPE|
 ||Retrieve attributes for specific provider by ID|GET|@/api/providers/PROVIDER_ID@||JSON dict with all attributes of the specific provider|
