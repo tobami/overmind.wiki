@@ -13,7 +13,7 @@ The goal is to have a *unified front-end* to public clouds, private clouds, and 
 
 Milestone 1 has been released as Overmind 0.1
 
-h2. Second milestone
+h2. Second milestone [in progress]
 
 As a second step, implement *Configuration Management*, a job queue and improve the UI
 * Caching of images [Done]
@@ -22,7 +22,7 @@ As a second step, implement *Configuration Management*, a job queue and improve 
 ** Plugin architecture. Start with a Chef-solo plugin
 ** Discuss best way to implement it.
 *** A server role could define both a machine type and a Chef role
-*** We can begin with a simple push using Little Chef
+*** We can begin with a simple push architecture using Little Chef
 * Begin to design and implement a good UI
 
 h2. Third milestone
