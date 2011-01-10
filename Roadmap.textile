@@ -17,22 +17,22 @@ h2. Second milestone
 
 As a second step, implement *Configuration Management*, a job queue and improve the UI
 * Caching of images [Done]
+* Celery job queue [Done]
 * Configuration Management
-** Plugin architecture. Start with Chef-solo and kokki plugins
+** Plugin architecture. Start with a Chef-solo plugin
 ** Discuss best way to implement it.
-*** A user can define roles associated to a tag
-*** We can begin with a simple push architecture using fabric. When a tag is added to a resource (instance/server), fabric instructs kokki/chef-solo to execute a role for that server
+*** A server role could define both a machine type and a Chef role
+*** We can begin with a simple push using Little Chef
 * Begin to design and implement a good UI
-* Possibly a job queue with Celery [Done]
 
 h2. Third milestone
 
-The main goal should be to complement the initial push architecture (fabric's kokki/Chef-solo calls) , with a *pull/queue architecture*.
+The main goal should be to complement or substitute the initial push architecture, with a *pull/queue architecture*.
 * Pull/queue architecture
-** Messaging architecture (RabbitMQ)
+** Messaging architecture
 ** Agent. The agent will just:
 *** Consume the queue
-*** Execute kokki when required, passing it the appropiate parameters
+*** Execute Chef Solo when required, passing it the appropriate parameters
 * UI should now be *great*
 
 h2. Fourth milestone
