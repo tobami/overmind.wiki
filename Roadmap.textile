@@ -1,6 +1,6 @@
 We want to develop iteratively, with bite-sized steps and refactor as needed.
 
-h2. First Milestone
+h2. First Milestone [Done]
 
 The goal is to have a *unified front-end* to public clouds, private clouds, and dedicated hardware.
 * Very basic Django Web UI [Done]
@@ -15,16 +15,15 @@ Milestone 1 has been released as Overmind 0.1
 
 h2. Second milestone
 
-As a second step, implement *Configuration Management* by associating CMS roles to Overmind tags
-* Caching of images
-* Node tagging
+As a second step, implement *Configuration Management*, a job queue and improve the UI
+* Caching of images [Done]
 * Configuration Management
 ** Plugin architecture. Start with Chef-solo and kokki plugins
 ** Discuss best way to implement it.
 *** A user can define roles associated to a tag
 *** We can begin with a simple push architecture using fabric. When a tag is added to a resource (instance/server), fabric instructs kokki/chef-solo to execute a role for that server
 * Begin to design and implement a good UI
-* Possibly a job queue with Celery
+* Possibly a job queue with Celery [Done]
 
 h2. Third milestone
 
